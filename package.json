@@ -1,6 +1,6 @@
 {
   "name": "cjmaybe",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "A small, friendly terminal portfolio by Chiranjeevi K (cj)",
   "type": "module",
   "bin": {
@@ -25,8 +25,8 @@
   "author": "Chiranjeevi K",
   "license": "MIT",
   "repository": {
-  "type": "git",
-  "url": "https://github.com/cjmaybe/cli-cjmaybe.git"
+    "type": "git",
+    "url": "https://github.com/cjmaybe/cli-cjmaybe.git"
   },
   "engines": {
     "node": ">=22"
