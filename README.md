@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👾 NPX cjmabe
+# 👾 NPX cjmaybe
 
 **My portfolio, but it lives in your terminal.**
 
