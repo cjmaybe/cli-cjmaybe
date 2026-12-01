@@ -82,19 +82,9 @@ npx cjmaybe --fast
 
 ## Terminal requirements
 
-- Node.js **18 or newer**
+- Node.js **22 or newer**
 - A terminal at least **120 columns** wide to see the full card with the dot art
 - A font with braille and box-drawing characters (most modern terminal fonts have them)
-
-## Run it locally
-
-```bash
-git clone <your-repo-url>
-cd cli-cjmaybe
-npm install
-npm start          # full experience
-npm run fast       # skip the intro
-```
 
 ## Make it your own
 

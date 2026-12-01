@@ -24,8 +24,12 @@
   ],
   "author": "Chiranjeevi K",
   "license": "MIT",
+  "repository": {
+  "type": "git",
+  "url": "https://github.com/cjmaybe/cli-cjmaybe.git"
+  },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "dependencies": {
     "boxen": "^9.0.0",
