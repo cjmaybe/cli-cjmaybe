@@ -1,0 +1,35 @@
+{
+  "name": "cjmaybe",
+  "version": "1.2.3",
+  "description": "A small, friendly terminal portfolio by Chiranjeevi K (cj)",
+  "type": "module",
+  "bin": {
+    "cjmaybe": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "start": "node bin/cli.js",
+    "fast": "node bin/cli.js --fast"
+  },
+  "keywords": [
+    "cli",
+    "portfolio",
+    "resume",
+    "npx",
+    "terminal",
+    "cjmaybe"
+  ],
+  "author": "Chiranjeevi K",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "boxen": "^9.0.0",
+    "chalk": "^6.0.1",
+    "figlet": "^1.13.0"
+  }
+}
